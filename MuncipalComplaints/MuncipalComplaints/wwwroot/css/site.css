@@ -1,0 +1,97 @@
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar-custom {
+    background-color: #004aad;
+}
+
+    .navbar-custom .nav-link,
+    .navbar-custom .navbar-brand {
+        color: #fff !important;
+        font-weight: 500;
+    }
+
+        .navbar-custom .nav-link:hover {
+            color: #ffcc00 !important;
+        }
+
+/* Footer */
+.footer-custom {
+    background: #004aad;
+    color: #fff;
+    padding: 15px 0;
+    text-align: center;
+    border-top: 4px solid #ffcc00;
+}
+
+/* Welcome badge */
+.welcome-badge {
+    background: #ffcc00;
+    color: #004aad;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-left: 10px;
+    font-size: 0.9rem;
+}
+
+/* Card Forms for Login/Register */
+.card {
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+    background: #fff;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+.card-header {
+    font-weight: 600;
+    font-size: 1.25rem;
+    background-color: #004aad;
+    color: #fff;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.btn-primary {
+    background-color: #004aad;
+    border-color: #004aad;
+    font-weight: 500;
+}
+
+    .btn-primary:hover {
+        background-color: #002f6c;
+        border-color: #002f6c;
+    }
+
+/* Form Controls */
+.form-floating > input {
+    height: 50px;
+    border-radius: 8px;
+}
+
+.text-danger {
+    font-size: 0.85rem;
+}
+
+/* Table styles */
+.table {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+    .table th {
+        background: #004aad;
+        color: #fff;
+        font-weight: 500;
+    }

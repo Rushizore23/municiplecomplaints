@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h2 class="mb-4">Welcome, @Context.Session.GetString("UserName")!</h2>
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 rounded-3 p-4 text-center">
+            <h4>📄 File a Complaint</h4>
+            <p>Submit a new complaint to the municipal office.</p>
+            <a asp-controller="Complaint" asp-action="Create" class="btn btn-primary">File Now</a>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 rounded-3 p-4 text-center">
+            <h4>📊 My Complaints</h4>
+            <p>View status of your submitted complaints.</p>
+            <a asp-controller="Complaint" asp-action="MyComplaints" class="btn btn-warning text-white">View Complaints</a>
+        </div>
+    </div>
+</div>

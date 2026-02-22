@@ -1,0 +1,113 @@
+﻿@using System.Text.Json
+@{
+    ViewData["Title"] = "Reports";
+
+    // Safe null handling
+    var categories = (ViewBag.ComplaintsByCategory as IEnumerable<dynamic>) ?? new List<dynamic>();
+    var statuses = (ViewBag.ComplaintsByStatus as IEnumerable<dynamic>) ?? new List<dynamic>();
+    var recentComplaints = (ViewBag.RecentComplaints as IEnumerable<MuncipalComplaints.Models.Complaint>) ?? new List<MuncipalComplaints.Models.Complaint>();
+    var totalComplaints = ViewBag.TotalComplaints ?? 0;
+}
+
+<h2 class="mt-3 mb-4">Complaint Reports</h2>
+
+<div class="row g-4">
+    <!-- Left Column: Charts -->
+    <div class="col-md-6">
+        <div class="card p-3 shadow-sm mb-4">
+            <h5 class="text-center">Complaints by Category</h5>
+            <canvas id="categoryChart"></canvas>
+        </div>
+
+        <div class="card p-3 shadow-sm">
+            <h5 class="text-center">Complaints by Status</h5>
+            <canvas id="statusChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Right Column: Summary and Table -->
+    <div class="col-md-6">
+        <div class="row g-3 mb-4">
+            <div class="col-12">
+                <div class="card p-3 shadow-sm text-center">
+                    <h5>Total Complaints</h5>
+                    <h3>@totalComplaints</h3>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="card p-3 shadow-sm">
+                    <h5>Recent Complaints</h5>
+                    <table class="table table-sm table-bordered mt-2 mb-0">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>#</th>
+                                <th>Title</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (recentComplaints.Any())
+                            {
+                                int count = 1;
+                                foreach (var c in recentComplaints)
+                                {
+                                    <tr>
+                                        <td>@count</td>
+                                        <td>@c.Title</td>
+                                        <td>@c.Status</td>
+                                    </tr>
+                                    count++;
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="3" class="text-center">No recent complaints</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Category bar chart
+        const ctxCategory = document.getElementById('categoryChart').getContext('2d');
+        new Chart(ctxCategory, {
+            type: 'bar',
+            data: {
+                labels: @Html.Raw(JsonSerializer.Serialize(categories.Select(c => c.Category))),
+                datasets: [{
+                    label: 'Complaints by Category',
+                    data: @Html.Raw(JsonSerializer.Serialize(categories.Select(c => c.Count))),
+                    backgroundColor: 'rgba(54, 162, 235, 0.6)'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: { legend: { display: false } },
+                scales: { y: { beginAtZero: true } }
+            }
+        });
+
+        // Status pie chart
+        const ctxStatus = document.getElementById('statusChart').getContext('2d');
+        new Chart(ctxStatus, {
+            type: 'pie',
+            data: {
+                labels: @Html.Raw(JsonSerializer.Serialize(statuses.Select(s => s.Status))),
+                datasets: [{
+                    label: 'Complaints by Status',
+                    data: @Html.Raw(JsonSerializer.Serialize(statuses.Select(s => s.Count))),
+                    backgroundColor: ['#f39c12', '#3498db', '#2ecc71']
+                }]
+            },
+            options: { responsive: true }
+        });
+    </script>
+}

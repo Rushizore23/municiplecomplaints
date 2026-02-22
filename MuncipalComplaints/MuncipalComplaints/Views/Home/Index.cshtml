@@ -1,0 +1,75 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+}
+
+<style>
+    .hero-section {
+        background: linear-gradient(rgba(0,74,173,0.8), rgba(0,74,173,0.8)), url("https://images.unsplash.com/photo-1568667256549-094345857637?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 100px 20px;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    .btn-custom {
+        background-color: #ffcc00;
+        color: #004aad;
+        font-weight: 600;
+        margin: 10px;
+    }
+
+    .features {
+        margin-top: 50px;
+    }
+
+        .features .card {
+            border: none;
+            border-radius: 12px;
+            transition: transform 0.2s;
+        }
+
+            .features .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            }
+</style>
+
+<div class="hero-section">
+    <h1>Welcome to Municipal Complaint System</h1>
+    <p>Register complaints and track their resolution easily.</p>
+
+    @if (string.IsNullOrEmpty(Context.Session.GetString("Role")))
+    {
+        <a asp-controller="Account" asp-action="Login" class="btn btn-custom btn-lg">Login</a>
+        <a asp-controller="Account" asp-action="Register" class="btn btn-light btn-lg">Register</a>
+    }
+    else
+    {
+        <a asp-controller="UserDashboard" asp-action="Index" class="btn btn-custom btn-lg">Go to Dashboard</a>
+    }
+</div>
+
+<div class="container features">
+    <div class="row text-center">
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>📢 Easy Complaint Filing</h4>
+                <p>Submit complaints in a few clicks anytime, anywhere.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>⚡ Real-Time Tracking</h4>
+                <p>Check status: pending, in process, or resolved.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>🤝 Transparent Resolution</h4>
+                <p>Admins resolve complaints quickly and transparently.</p>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,714 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\C#\\MuncipalComplaints\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\admindashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\admindashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\admindashboard\\allcomplaints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\admindashboard\\allcomplaints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\admindashboard\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\admindashboard\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\admindashboard\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\admindashboard\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250924080524_ne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MuncipalComplaints\\Migrations\\20250924080524_ne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\complaint\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\complaint\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\controllers\\complaintcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\controllers\\complaintcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\models\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\models\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\complaint\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\complaint\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\complaint\\mycomplaints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\complaint\\mycomplaints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\userdashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\userdashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250919064501_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MuncipalComplaints\\Migrations\\20250919064501_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\migrations\\20250918161254_abc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\migrations\\20250918161254_abc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\migrations\\20250919075544_updatemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\migrations\\20250919075544_updatemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\migrations\\20250919062023_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\migrations\\20250919062023_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\migrations\\20250923085826_updatemod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\migrations\\20250923085826_updatemod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\migrations\\20250923074604_updatecomplaintmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\migrations\\20250923074604_updatecomplaintmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\migrations\\20250923091251_ab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\migrations\\20250923091251_ab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|z:\\c#\\muncipalcomplaints\\muncipalcomplaints\\migrations\\20250924080638_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A19424B7-5C74-4D89-9AA8-3FDF81589FD4}|MuncipalComplaints\\MuncipalComplaints.csproj|solutionrelative:muncipalcomplaints\\migrations\\20250924080638_to.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 224,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250924080524_ne.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250924080524_ne.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250924080524_ne.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250924080524_ne.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250924080524_ne.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:05:25.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Models\\User.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\User.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Models\\User.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:03:19.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\AdminDashboard\\Index.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\Index.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\AdminDashboard\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwCgAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T06:30:32.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:51:28.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminDashboardController.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\AdminDashboardController.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Controllers\\AdminDashboardController.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\AdminDashboardController.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Controllers\\AdminDashboardController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowD8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:29:12.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Controllers\\HomeController.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:31:17.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Program.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Program.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Program.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:09:28.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250924080638_to.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250924080638_to.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250924080638_to.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250924080638_to.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250924080638_to.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:06:38.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AllComplaints.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\AllComplaints.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\AdminDashboard\\AllComplaints.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\AllComplaints.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\AdminDashboard\\AllComplaints.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAuwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T08:09:51.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\Users.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\AdminDashboard\\Users.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\Users.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\AdminDashboard\\Users.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T08:14:29.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Reports.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\Reports.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\AdminDashboard\\Reports.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\AdminDashboard\\Reports.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\AdminDashboard\\Reports.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAuwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T08:18:00.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ComplaintController.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\ComplaintController.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Controllers\\ComplaintController.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\ComplaintController.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Controllers\\ComplaintController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:50:50.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Complaint\\Create.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Complaint\\Create.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Complaint\\Create.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Complaint\\Create.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T08:06:57.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Complaint.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\Complaint.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Models\\Complaint.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\Complaint.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Models\\Complaint.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA7wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:04:15.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Controllers\\AccountController.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAqwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:13:46.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Account\\Register.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T05:52:28.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Account\\Login.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T06:42:16.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Complaint\\Index.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Complaint\\Index.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Complaint\\Index.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Complaint\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T08:56:32.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\wwwroot\\css\\site.css",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MuncipalComplaints\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAcwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-23T09:23:00.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Models\\RegisterViewModel.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:03:42.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Home\\Index.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:02:44.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Models\\LoginViewModel.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:39:22.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250923091251_ab.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250923091251_ab.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250923091251_ab.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250923091251_ab.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250923091251_ab.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:12:51.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MyComplaints.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Complaint\\MyComplaints.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Complaint\\MyComplaints.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Complaint\\MyComplaints.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Complaint\\MyComplaints.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:58:42.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\UserDashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\UserDashboard\\Index.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\UserDashboard\\Index.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\UserDashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T06:30:55.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserDashboardController.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\UserDashboardController.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Controllers\\UserDashboardController.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Controllers\\UserDashboardController.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Controllers\\UserDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:30:07.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20250923085826_UpdateMod.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250923085826_UpdateMod.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250923085826_UpdateMod.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250923085826_UpdateMod.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250923085826_UpdateMod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:58:26.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:07:18.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Models\\SmtpSettings.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\SmtpSettings.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Models\\SmtpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:52:38.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\appsettings.json",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\appsettings.json",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\appsettings.json",
+              "RelativeToolTip": "MuncipalComplaints\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T16:11:21.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T06:26:22.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Home\\Login.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:34:30.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T05:47:36.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Home\\About.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:07:35.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\_ViewImports.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T08:28:35.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\_ViewStart.cshtml",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T08:28:33.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20250923074604_UpdateComplaintModel.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250923074604_UpdateComplaintModel.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250923074604_UpdateComplaintModel.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250923074604_UpdateComplaintModel.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250923074604_UpdateComplaintModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:46:04.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20250919075544_UpdateModels.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250919075544_UpdateModels.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250919075544_UpdateModels.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250919075544_UpdateModels.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250919075544_UpdateModels.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:55:45.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20250919064501_login.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250919064501_login.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250919064501_login.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250919064501_login.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250919064501_login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:45:01.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Models\\ErrorViewModel.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:25:06.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20250919062023_new.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250919062023_new.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250919062023_new.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250919062023_new.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250919062023_new.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:20:23.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "MuncipalComplaints\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-18T17:29:51.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20250918161254_abc.cs",
+              "DocumentMoniker": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250918161254_abc.cs",
+              "RelativeDocumentMoniker": "MuncipalComplaints\\Migrations\\20250918161254_abc.cs",
+              "ToolTip": "Z:\\C#\\MuncipalComplaints\\MuncipalComplaints\\Migrations\\20250918161254_abc.cs",
+              "RelativeToolTip": "MuncipalComplaints\\Migrations\\20250918161254_abc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:12:54.963Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

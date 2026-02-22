@@ -1,0 +1,84 @@
+﻿@model List<MuncipalComplaints.Models.Complaint>
+@{
+    ViewData["Title"] = "All Complaints";
+    var userName = Context.Session.GetString("UserName");
+}
+
+<div class="container-fluid">
+    <div class="row vh-100">
+        <!-- Sidebar -->
+        <nav class="col-md-3 col-lg-2 bg-dark text-white p-3 d-flex flex-column">
+            <h4 class="mb-4">👨‍💼 Admin Panel</h4>
+            <ul class="nav flex-column">
+                <li class="nav-item mb-2"><a asp-action="Index" class="nav-link text-white">🏠 Dashboard</a></li>
+                <li class="nav-item mb-2"><a asp-action="Users" class="nav-link text-white">👥 Manage Users</a></li>
+                <li class="nav-item mb-2"><a asp-action="AllComplaints" class="nav-link text-white">📋 All Complaints</a></li>
+                <li class="nav-item mb-2"><a asp-action="Reports" class="nav-link text-white">📈 Reports</a></li>
+                <li class="nav-item mt-auto"><a asp-controller="Account" asp-action="Logout" class="nav-link text-danger">🚪 Logout</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main content -->
+        <main class="col-md-9 col-lg-10 p-4 overflow-auto">
+            <h2 class="mb-4">All Complaints</h2>
+
+            <table class="table table-bordered table-striped">
+                <thead class="table-dark">
+                    <tr>
+                        <th>#</th>
+                        <th>User ID</th>
+                        <th>Title</th>
+                        <th>Description</th>
+                        <th>Category</th>
+                        <th>Image</th>
+                        <th>Status</th>
+                        <th>Created On</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        int count = 1;
+                        foreach (var complaint in Model)
+                        {
+                            <tr>
+                                <td>@count</td>
+                                <td>@complaint.UserId</td>
+                                <td>@complaint.Title</td>
+                                <td>@complaint.Description</td>
+                                <td>@complaint.Category</td>
+                                <td>
+                                    @if (!string.IsNullOrEmpty(complaint.ImagePath))
+                                    {
+                                        <img src="@complaint.ImagePath" style="width:100px; height:auto;" />
+                                    }
+                                </td>
+                                <td>@complaint.Status</td>
+                                <td>@complaint.CreatedOn.ToString("dd/MM/yyyy HH:mm")</td>
+                                <td>
+                                    <form asp-action="ChangeStatus" method="post" class="d-flex gap-1">
+                                        <input type="hidden" name="id" value="@complaint.Id" />
+                                        <select name="status" class="form-select form-select-sm">
+                                            <option value="Pending" selected="@("Pending" == complaint.Status)">Pending</option>
+                                            <option value="In Progress" selected="@("In Progress" == complaint.Status)">In Progress</option>
+                                            <option value="Resolved" selected="@("Resolved" == complaint.Status)">Resolved</option>
+                                        </select>
+                                        <button type="submit" class="btn btn-sm btn-primary">Update</button>
+                                    </form>
+                                </td>
+                            </tr>
+                            count++;
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="9" class="text-center">No complaints found.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </main>
+    </div>
+</div>
